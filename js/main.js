@@ -137,6 +137,7 @@
     if (reduced) { root.classList.add('is-ready'); showStatic(); onResize(showStatic); return; }
 
     var intro = buildIntro(), scroll = buildScroll(), scene = $('[data-scene]'), inView = true;
+    var wave = Astra.createHandWave($('.hand--ai'));
     Astra.timelines = { intro: intro, scroll: scroll };
     root.classList.add('is-ready');
 
@@ -149,12 +150,12 @@
     }
 
     new IntersectionObserver(function (e) { inView = e[0].isIntersecting; }).observe(scene);
-    gsap.ticker.add(function (t, dt) { if (inView) energy.tick(dt / 1000); });
+    gsap.ticker.add(function (t, dt) { if (inView) { energy.tick(dt / 1000); if (intro.time() > C.intro.hands.at) wave.tick(dt / 1000); } });
     window.addEventListener('scroll', function () { walk.sync(scroll.progress()); }, { passive: true });
 
     onResize(function (modeChanged) {
       if (modeChanged) { location.reload(); return; }                         // desktop ↔ mobile use different timelines
-      ScrollTrigger.refresh(); energy.touch(); walk.relayout();
+      ScrollTrigger.refresh(); energy.touch(); wave.resize(); walk.relayout();
     });
   }
   function onResize(fn) {
@@ -169,6 +170,6 @@
   }
 
   /* wait for the headline font and the hands so nothing pops in, but never longer than 2.5s */
-  var ready = [document.fonts.load('64px "Season Mix"'), document.fonts.load('16px Switzer')].concat(['.sky__plate--hero', '.hand--ai', '.hand--human', '.leaf--right', '.leaf--left'].map(function (s) { return $(s).decode().catch(function () {}); }));
+  var ready = [document.fonts.load('64px "Season Mix"'), document.fonts.load('16px Switzer')].concat(['.sky__plate--hero', '.hand--ai img', '.hand--human', '.leaf--right', '.leaf--left'].map(function (s) { return $(s).decode().catch(function () {}); }));
   Promise.race([Promise.all(ready), new Promise(function (r) { setTimeout(r, 2500); })]).then(start, start);
 })();

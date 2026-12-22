@@ -86,6 +86,9 @@ hr { width: 100%; height: 1px; margin: 0; border: 0; background: var(--app-line)
 .hands, .layer { inset: 0; position: absolute; pointer-events: none; }
 .hand { position: absolute; height: auto; max-width: none; }
 .hand--ai { left: calc(var(--ox) - 37 * var(--s)); top: calc(var(--oy) + calc(473.4 * var(--s))); width: calc(873 * var(--s)); }
+.hand--ai img { display: block; width: 100%; height: auto; }
+.hand--ai canvas { position: absolute; left: calc(-24 * var(--s)); top: calc(-24 * var(--s)); width: calc(921 * var(--s)); height: calc(459 * var(--s)); display: none; }   /* 24 = PAD in js/hand-wave.js */
+.hand--ai.has-wave img { visibility: hidden; } .hand--ai.has-wave canvas { display: block; }
 .hand--human { left: calc(var(--ox) + calc(996 * var(--s))); top: calc(var(--oy) + calc(424.6 * var(--s))); width: calc(924 * var(--s)); }
 
 .rail { position: absolute; top: 0; bottom: 0; width: 27.5px; overflow: hidden; pointer-events: none; }

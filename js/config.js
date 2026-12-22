@@ -30,6 +30,15 @@ Astra.config = {
     glow: 0.55             // fingertip glow opacity
   },
 
+  /* Slow wave through the blue AI hand. The fingertips stay still so the lines stay attached. */
+  handWave: {
+    amplitude: 7,          // height of the long swell, px at 1920 (0 for both this and ripple = off)
+    ripple: 2.2,           // height of the finer ripple on top of it
+    speed: 1,              // 1 = one swell about every 12 seconds, 0.5 = half as fast
+    sheen: 0.05,           // how much the light shifts with the wave
+    fadeIn: 3              // seconds to grow from still to full movement
+  },
+
   /* ---------- 3. Scroll: hero → dashboard ----------
      `length` is the scroll distance of the whole transition in window heights.
      Each step is [from, to] in percent of that distance. Steps may overlap.          */

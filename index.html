@@ -38,7 +38,7 @@
         <!-- ============ Hands ============ -->
         <!-- data-enter = page-load entrance · data-move = scroll movement (separate wrappers so they never fight) -->
         <div class="hands" aria-hidden="true">
-          <div class="layer" data-enter="ai"><img class="hand hand--ai" data-move="hand-ai" src="assets/img/hand-ai.webp" width="873" height="411" alt=""></div>
+          <div class="layer" data-enter="ai"><div class="hand hand--ai" data-move="hand-ai"><img src="assets/img/hand-ai.webp" width="873" height="411" alt=""><canvas></canvas></div></div>
           <div class="rail rail--right" aria-hidden="true"><div class="rail__labels" data-rail="38.4"></div></div>
           <div class="layer" data-enter="human"><img class="hand hand--human" data-move="hand-human" src="assets/img/hand-human.webp" width="924" height="429" alt=""></div>
         </div>
@@ -205,6 +205,7 @@
   <script src="js/config.js" defer></script>
   <script src="js/layout.js" defer></script>
   <script src="js/energy.js" defer></script>
+  <script src="js/hand-wave.js" defer></script>
   <script src="js/walkthrough.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
