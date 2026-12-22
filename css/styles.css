@@ -33,7 +33,7 @@
   --font-display: "Season Mix", Georgia, serif;
   --font-ui: "Regesto Grotesk", "Switzer", system-ui, sans-serif;   /* Regesto Grotesk in Figma */
   --font-tag: "Matter", "Switzer", system-ui, sans-serif;           /* Matter in Figma */
-  --nav-tracking: -.036em; --nav-cta-tracking: .01em;               /* fits Switzer to Regesto's widths; with the real font use 0 and .03em */
+  --nav-tracking: .004em; --nav-cta-tracking: .017em;               /* fits Switzer to Regesto's widths; with the real font use .04em and .03em */
   --font-app: "Inter", system-ui, sans-serif;
 }
 
@@ -102,20 +102,21 @@ hr { width: 100%; height: 1px; margin: 0; border: 0; background: var(--app-line)
 .rail--right .rail__labels i { transform: translateX(-2.7px); }
 
 /* ---------- Navigation ---------- */
-.nav { z-index: 20; left: 50%; top: calc(28 * var(--u)); width: calc(1120 * var(--u)); height: calc(81 * var(--u)); margin-left: calc(-560 * var(--u)); padding: 0 calc(20 * var(--u)) 0 calc(32 * var(--u)); display: flex; align-items: center; justify-content: space-between; border-radius: calc(16 * var(--u)); }
+.nav { z-index: 20; left: 50%; top: calc(20 * var(--u)); width: calc(1120 * var(--u)); height: calc(65 * var(--u)); margin-left: calc(-560 * var(--u)); padding: 0 calc(12 * var(--u)) 0 calc(32 * var(--u)); display: flex; align-items: center; justify-content: space-between; border-radius: calc(12 * var(--u)); }
 .nav::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: radial-gradient(ellipse calc(230 * var(--u)) calc(78 * var(--u)) at 100% 100%, rgba(255, 246, 253, .3), rgba(255, 246, 253, 0)) rgba(255, 255, 255, .2); -webkit-backdrop-filter: blur(17px); backdrop-filter: blur(17px); box-shadow: inset 0 -6px 34px rgba(255, 255, 255, .25), inset -3px 5px 6px rgba(255, 255, 255, .28), 0 20px 62px rgba(0, 0, 0, .03); }
 .nav__logo { width: calc(96 * var(--u)); height: calc(36 * var(--u)); background: #fff; -webkit-mask: url("../assets/img/astra-logo.png") center / contain no-repeat; mask: url("../assets/img/astra-logo.png") center / contain no-repeat; }
-.nav__links { position: absolute; left: calc(306 * var(--u)); display: flex; gap: calc(24 * var(--u)); }
-.nav__link { display: inline-flex; align-items: center; gap: calc(8.6 * var(--u)); font: 400 max(13px, calc(16 * var(--u)))/1.31 "Switzer", sans-serif; letter-spacing: var(--nav-tracking); color: var(--ink); white-space: nowrap; transition: opacity .2s; }
+.nav__links { position: absolute; left: calc(335 * var(--u)); display: flex; gap: calc(32 * var(--u)); }
+.nav__link { display: inline-flex; align-items: center; gap: calc(4 * var(--u)); font: 400 max(13px, calc(16 * var(--u)))/1.31 "Switzer", sans-serif; letter-spacing: var(--nav-tracking); color: var(--ink); white-space: nowrap; transition: opacity .2s; }
+.nav__signin { letter-spacing: calc(var(--nav-tracking) - .03em); }
 .nav__link:hover { opacity: .62; }
 .nav__link img { width: calc(16 * var(--u)); height: calc(16 * var(--u)); }
 .nav__actions { display: flex; align-items: center; gap: calc(20 * var(--u)); }
-.nav__cta { display: flex; align-items: center; height: calc(41 * var(--u)); padding: calc(1 * var(--u)) calc(16 * var(--u)) 0; border-radius: calc(8 * var(--u)); background: #fff; font: 500 max(12px, calc(14 * var(--u)))/1.31 "Switzer", sans-serif; letter-spacing: var(--nav-cta-tracking); color: var(--ink); white-space: nowrap; transition: background-color .2s; }
+.nav__cta { display: flex; align-items: center; height: calc(41 * var(--u)); padding: calc(1 * var(--u)) calc(16 * var(--u)) 0; border-radius: calc(8 * var(--u)); background: #fff; font: 600 max(12px, calc(14 * var(--u)))/1.31 "Switzer", sans-serif; letter-spacing: var(--nav-cta-tracking); color: var(--ink); white-space: nowrap; transition: background-color .2s; }
 .nav__cta:hover { background: #eef4ff; }
 .burger, .mobile-menu { display: none; }
 
 /* ---------- Hero copy ---------- */
-.copy { z-index: 3; left: 50%; top: calc(149 * var(--u)); width: calc(906 * var(--u)); margin-left: calc(-453 * var(--u)); display: flex; flex-direction: column; align-items: center; }
+.copy { z-index: 3; left: 50%; top: calc(125 * var(--u)); width: calc(906 * var(--u)); margin-left: calc(-453 * var(--u)); display: flex; flex-direction: column; align-items: center; }
 .badge { display: flex; align-items: center; gap: calc(12 * var(--u)); height: calc(40 * var(--u)); padding: 0 calc(16 * var(--u)) 0 calc(8 * var(--u)); border-radius: calc(6 * var(--u)); background: #fff; font: 400 calc(16 * var(--u))/1 var(--font-ui); letter-spacing: -.004em; white-space: nowrap; }
 .badge img { width: calc(24 * var(--u)); height: calc(24 * var(--u)); }
 .title { margin-top: calc(16 * var(--u)); font: 400 calc(64 * var(--u))/1.2 var(--font-display); letter-spacing: -.02em; text-align: center; white-space: nowrap; }
@@ -243,9 +244,9 @@ hr { width: 100%; height: 1px; margin: 0; border: 0; background: var(--app-line)
 /* ---------- Tablet: menu collapses ---------- */
 @media (max-width: 1023px) {
   .nav__links, .nav__signin { display: none; }
-  .nav { height: 60px; padding: 0 12px 0 20px; border-radius: 14px; }
+  .nav { height: 50px; padding: 0 8px 0 20px; border-radius: 12px; }
   .nav__logo { width: 84px; height: 32px; }
-  .nav__cta { height: 38px; padding: 0 14px; border-radius: 8px; font-size: 14px; }
+  .nav__cta { height: 34px; padding: 0 14px; border-radius: 8px; font-size: 14px; }
   .nav__actions { gap: 8px; }
   .burger { position: relative; display: block; width: 40px; height: 40px; }
   .burger span { position: absolute; left: 10px; right: 10px; top: 16px; height: 1.5px; background: var(--ink); transition: transform .3s ease; }
@@ -259,7 +260,8 @@ hr { width: 100%; height: 1px; margin: 0; border: 0; background: var(--app-line)
 
 /* ---------- Mobile (js/layout.js switches at the same width) ---------- */
 @media (max-width: 767px) {
-  .nav { left: 12px; right: 12px; top: 12px; width: auto; margin: 0; }
+  .nav { left: 12px; right: 12px; top: 12px; width: auto; height: 60px; margin: 0; padding-right: 12px; border-radius: 14px; }
+  .nav__cta { height: 38px; }
   .copy { left: 20px; right: 20px; top: 100px; width: auto; margin: 0; }
   .badge { height: 34px; padding: 0 12px 0 6px; gap: 8px; border-radius: 6px; font-size: 13px; } .badge img { width: 20px; height: 20px; }
   .title { margin-top: 14px; font-size: clamp(34px, 10.4vw, 52px); line-height: 1.17; white-space: normal; text-wrap: balance; }

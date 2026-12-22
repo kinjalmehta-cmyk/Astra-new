@@ -32,7 +32,7 @@
       s = vw / 1920;
       for (var keep = 0.35; keep >= 0; keep -= 0.05) {
         u = s < 1 ? s + (1 - s) * keep : s;
-        copyBottom = 518 * u; oy = copyBottom - 518 * s;
+        copyBottom = 494 * u; oy = copyBottom - 494 * s;
         if (oy + 800 * s + 124 * u <= vh) break;
       }
       d = u;
@@ -42,7 +42,7 @@
 
     /* The rectangle sits directly below the headline block */
     var rw = mobile ? vw - 24 : 1134 * u;
-    var R = L.rect = { x: (vw - rw) / 2, y: copyBottom + (mobile ? 30 : 34 * u), w: rw };
+    var R = L.rect = { x: (vw - rw) / 2, y: copyBottom + (mobile ? 30 : 58 * u), w: rw };
     set('--rect-x', R.x); set('--rect-y', R.y); set('--rect-w', R.w);
     R.h = frame.offsetHeight;                         // tabs + dashboard + padding
     R.tab = $('.strip').offsetHeight;

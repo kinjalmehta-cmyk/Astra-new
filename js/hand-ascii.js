@@ -82,7 +82,7 @@
     function draw() {
       var e = live * live * (3 - 2 * live);                                 // eases in from the still picture
       gl.uniform1f(u.t, time); gl.uniform1f(u.cover, cfg.cover); gl.uniform1f(u.flash, cfg.flash); gl.uniform1f(u.strength, cfg.strength * e);
-      gl.uniform1f(u.cell, Math.max(cfg.cell, 7.5 / Astra.L.s));             // never smaller than 7.5 screen px, so symbols stay readable
+      gl.uniform1f(u.cell, Math.max(cfg.cell, 6.5 / Astra.L.s));             // never smaller than 6.5 screen px, so symbols stay readable
       gl.uniform1f(u.px, (W + 2 * PAD) / canvas.width);
       gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     }

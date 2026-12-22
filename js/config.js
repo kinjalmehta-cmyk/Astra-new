@@ -33,7 +33,7 @@ Astra.config = {
   /* Blinking ASCII symbols on the blue AI hand. */
   handAscii: {
     cover: 0.48,           // how much of the hand is lit at once: 0.4 = a few patches, 0.7 = most of it
-    cell: 13,              // grid size, px at 1920
+    cell: 11,              // grid size, px at 1920
     flash: 0.07,           // share of lit cells that flash brighter
     strength: 0.95,        // 0 = off, 1 = full
     speed: 1,              // 0.5 = calmer, 2 = faster
