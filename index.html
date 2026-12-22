@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Astra · #1 pentest platform for autonomous &amp; expert led pentests</title>
+  <meta name="description" content="Astra is the #1 pentest platform for autonomous and expert led pentests at machine speed.">
+  <meta name="theme-color" content="#4f9ff8">
+  <link rel="preload" href="assets/fonts/season-mix-trial-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/switzer-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/sky-hero.webp" as="image" type="image/webp">
+  <link rel="preload" href="assets/img/hand-ai.webp" as="image" type="image/webp">
+  <link rel="preload" href="assets/img/hand-human.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#hero-title">Skip to content</a>
+
+  <main>
+    <!-- .story is taller than the screen; .scene sticks inside it while the scroll timeline plays -->
+    <section class="story" data-story aria-labelledby="hero-title">
+      <div class="scene" data-scene>
+
+        <!-- ============ Background ============ -->
+        <div class="sky" data-sky aria-hidden="true">
+          <img class="sky__plate sky__plate--hero" src="assets/img/sky-hero.webp" width="1920" height="1040" alt="" decoding="async" fetchpriority="high">
+          <img class="sky__plate sky__plate--product" data-sky-product src="assets/img/sky-product.webp" width="1920" height="1567" alt="" decoding="async">
+          <svg class="arcs arcs--top" data-arcs-top viewBox="0 0 1920 1040" fill="none" stroke="#fff" stroke-width="2.43" opacity=".5"><path d="M1963.67 19 L-44.24 2026.91 M1930.97 1028.86 H1.13"/><circle cx="967.77" cy="1022.96" r="963.91"/></svg>
+          <svg class="arcs arcs--bottom" viewBox="0 1040 1920 527" fill="none" stroke="#fff" stroke-width="2.43" opacity=".5"><path d="M1963.67 19 L-44.24 2026.91"/><circle cx="967.77" cy="1022.96" r="963.91"/></svg>
+          <div class="noise"></div>
+        </div>
+        <div class="leaves" aria-hidden="true">
+          <img class="leaf leaf--right" data-leaf="right" src="assets/img/leaves-right.webp" width="681" height="383" alt="" decoding="async">
+          <img class="leaf leaf--left" data-leaf="left" src="assets/img/leaves-left.webp" width="436" height="775" alt="" decoding="async">
+        </div>
+
+        <!-- ============ Hands ============ -->
+        <!-- data-enter = page-load entrance · data-move = scroll movement (separate wrappers so they never fight) -->
+        <div class="hands" aria-hidden="true">
+          <div class="layer" data-enter="ai"><img class="hand hand--ai" data-move="hand-ai" src="assets/img/hand-ai.webp" width="873" height="411" alt=""></div>
+          <div class="rail rail--right" aria-hidden="true"><div class="rail__labels" data-rail="38.4"></div></div>
+          <div class="layer" data-enter="human"><img class="hand hand--human" data-move="hand-human" src="assets/img/hand-human.webp" width="924" height="429" alt=""></div>
+        </div>
+
+        <div class="rail rail--left" aria-hidden="true"><div class="rail__labels" data-rail="-91.6"></div></div>
+
+        <!-- ============ Navigation ============ -->
+        <header class="nav" data-nav>
+          <a class="nav__logo" href="#" aria-label="Astra home"></a>
+          <nav class="nav__links" aria-label="Primary">
+            <button class="nav__link" type="button">Product <img src="assets/icons/chevron-down.svg" width="16" height="16" alt=""></button>
+            <button class="nav__link" type="button">Pentest <img src="assets/icons/chevron-down.svg" width="16" height="16" alt=""></button>
+            <a class="nav__link" href="#">Pricing</a>
+            <a class="nav__link" href="#">Customers</a>
+            <a class="nav__link" href="#">Partners</a>
+          </nav>
+          <div class="nav__actions">
+            <a class="nav__link nav__signin" href="#">Sign In</a>
+            <a class="nav__cta" href="#">Speak to sales</a>
+            <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
+          </div>
+          <div class="mobile-menu" id="mobile-menu" hidden>
+            <a href="#">Product</a><a href="#">Pentest</a><a href="#">Pricing</a><a href="#">Customers</a><a href="#">Partners</a><a href="#">Sign In</a>
+          </div>
+        </header>
+
+        <!-- ============ Hero copy ============ -->
+        <div class="copy" data-copy>
+          <a class="badge" href="#" data-badge><img src="assets/icons/g2.svg" width="24" height="24" alt="">G2 LEADER, FALL 2026</a>
+          <h1 class="title" id="hero-title" data-title aria-label="#1 pentest platform for autonomous &amp; expert led pentests at machine speed.">
+            <span class="title__line" aria-hidden="true"><span class="title__hl">#1 pentest<svg class="underline" data-underline viewBox="0 0 266.447 17.6815" fill="none">
+              <defs><mask id="underline-mask" maskUnits="userSpaceOnUse" x="-20" y="-20" width="310" height="60"><path data-underline-path stroke="#fff" stroke-width="22" d="M0 17.338C3.834 16.384 10.884 13.812 26.898 9.17 36.281 6.449 42.689 6.425 46.046 5.466 51.043 4.04 67.926 2.89 89.752 3.049 102.107 3.139 109.767 4.489 118.754 5.616 132.171 7.298 138.664 7.378 145.098 8.024 154.872 9.004 164.343 10.595 171.268 11.554 174.042 11.938 185.476 12.522 201.364 12.681 218.57 12.853 239.82 12.849 244.795 10.605 251.696 7.715 258.121 4.508 261.979 1.936L268 -2"/></mask>
+                <radialGradient id="underline-glow"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+              <g mask="url(#underline-mask)"><path fill="#fff" d="M0 13.07C1.36 12.17 2.97 11.42 4.77 11.1C5.19 11.03 5.27 11.43 5.46 11.44C5.8 11.46 6.16 10.88 6.24 10.86C6.67 10.71 6.72 11.46 6.79 11.46C7.54 11.53 7.09 10.81 7.71 10.53C8.5 10.18 9.6 9.98 10.61 9.7C10.97 9.61 10.99 10.18 11.72 9.9C12.25 9.7 13.71 8.59 14.66 9C14.74 9.24 14.73 9.53 14.77 9.79C15.55 8.45 15.94 8.38 17.57 8.15C17.82 8.12 17.92 7.64 18.4 7.66C18.89 7.68 19.08 8.31 19.95 8.04C20.27 7.94 20.31 7.44 20.77 7.28C22.1 6.82 24.81 6.63 25.92 6.33C26.32 6.22 26.68 6.1 27.02 5.96C28.55 5.34 29.56 4.57 31.27 4.4C31.43 4.39 31.2 4.97 31.49 4.91C31.78 4.85 31.93 4.12 32 4.09C32.74 3.74 34.55 4.31 34.96 4.12C35.95 3.66 34.87 3.55 36.29 3.17C37.66 2.81 39.69 3.41 41.04 3.4C42.61 3.38 42.91 2.05 44.2 3.21C44.97 3.07 45.73 2.92 46.32 2.74C50.01 1.74 53.16 1.48 56.49 1.11C56.5 1.37 56.51 1.64 56.52 1.91C56.83 1.7 57.16 1.48 57.46 1.28C57.43 1.48 57.4 1.68 57.36 1.88C58.84 0.99 60.18 0.5 61.99 0.6C62.03 0.6 61.97 1.14 62 1.15C62.41 1.23 62.83 0.79 63.19 0.87C64.08 1.05 65.57 2.14 64.86 0.75C66.87 0.94 69.2 0.36 71.11 0.58C71.94 0.67 72.21 1.51 72.6 1.55C72.99 1.58 72.77 0.86 72.91 0.83C73.76 0.64 75.12 0.64 75.29 1.45C75.46 1.12 75.62 0.79 75.79 0.46C75.7 1.36 78.28 0.94 78.97 0.95C79.09 0.95 79.11 1.35 79.21 1.34C80.24 1.28 80.5 0.66 81.39 0.44C81.7 0.36 81.22 1.07 82.02 0.76C82.09 0.73 82.05 0.1 83.01 0.1C84.55 0.09 87.48 -0.16 89.31 0.16C89.46 0.19 89 0.86 89.69 0.71C89.94 0.65 89.82 0.17 90.42 0.17C90.55 0.17 90.69 0.17 90.82 0.17C93.07 0.23 95.41 0.76 97.7 0.44C97.58 0.98 96.7 1.55 98 1.27C98.21 1.22 98.08 0.73 98.18 0.71C98.93 0.61 99.56 1 100.38 0.87C100.62 0.83 100.7 0.45 101.01 0.38C101.46 0.27 101.62 0.83 102.14 0.64C102.97 0.34 103.14 -0.17 104.04 0.93C109.51 1.36 114.91 1.89 120.13 2.95C120.27 2.98 120.41 3.01 120.54 3.04C122.15 2.95 123.63 2.79 125.28 2.86C125.76 2.88 125.77 3.58 126.57 3.44C126.74 3.41 128.05 2.79 128.09 4.2C128.45 4.12 128.66 4.14 128.96 4.09C128.76 3.86 128.55 3.63 128.36 3.41C129.57 3.75 130.63 3.36 131.75 3.22C132.57 3.12 131.94 3.67 132.44 3.65C132.94 3.64 133.18 3.52 133.74 4.29C134.3 3.5 134.57 4.11 135.47 4.2C135.57 4.21 136.16 3.93 136.61 4.03C136.95 4.1 137.01 4.62 137.55 4.58C137.64 4.58 138.82 4.02 139.19 3.98C139.76 3.93 140.61 4.66 140.72 4.67C142.3 4.9 142.97 4.3 144.03 5.47C144.31 4.84 145.3 4.55 146.08 4.69C146.2 4.71 146.33 4.75 146.47 4.8C147.47 5.19 148.9 6.21 149.26 5.03C150.31 5.77 150.23 5.38 151.56 5.52C152.77 5.65 155.88 6.59 156.86 6.65C157.84 6.71 157.47 5.88 157.87 5.83C158.53 5.75 158.11 6.26 158.54 6.32C159.77 6.46 160.84 6.51 162.04 6.43C162.04 6.84 162.05 7.24 162.06 7.65C162.14 7.52 162.22 7.4 162.3 7.28C162.55 7.32 162.83 7.35 163.06 7.4C161.36 5.38 164.92 7.8 166.06 8.02C167.02 8.2 168.75 7.61 169.84 7.59C170.1 7.58 169.86 7.99 169.91 7.98C170.55 7.95 170.69 7.67 171.51 7.83C171.94 7.92 172.31 8.5 172.72 8.58C172.73 8.58 172.73 8.58 172.74 8.58C175.56 8.97 178.81 8.56 181.92 8.65C182.45 8.66 182.88 9.34 183.34 9.37C183.98 9.42 184.42 8.89 185.01 8.9C185.62 8.92 186.47 9.59 186.88 9.51C187.29 9.42 186.62 8.78 187.36 8.97C187.7 9.06 187.07 9.51 187.5 9.53C188.83 9.62 190.72 9.1 192.12 9.69C192.06 9.55 191.98 9.42 191.91 9.29C193.42 9.38 194.75 9.74 196.3 9.82C196.85 9.84 197.84 9.45 198.37 9.46C198.91 9.47 199.15 9.92 199.58 9.94C199.75 9.94 199.69 9.55 199.81 9.56C200.85 9.64 201.55 10.03 202.44 10.22C202.79 10.3 203.19 10.35 203.64 10.33C209.34 10.09 215.2 9.86 220.95 9.53C221.18 9.52 221.33 9 221.67 8.92C222.18 8.79 222.21 9.25 222.28 9.27C222.74 9.36 222.55 8.94 223.16 8.93C224.49 8.91 226.65 9.24 227.98 9.16C231.03 8.99 233.59 8.48 236.5 8.06C236.7 8.02 236.6 8.65 236.98 8.62C239.53 8.45 240.13 7.86 242.95 7.49C243.44 7.41 244.06 7.28 244.32 7.2C244.33 7.2 244.39 7.17 244.41 7.16C247.6 6.04 251.92 4.34 254.69 2.99C254.69 3 254.69 3 254.69 3C255.24 1.45 256.69 1 258.21 1.12C254.78 5.23 250.14 7.42 245.3 9.3C245.29 9.3 245.27 9.31 245.27 9.31C243.42 9.99 240.8 10.16 238.34 10.45C229.99 11.3 220.87 13.34 212.22 13.07C211.41 13.04 211.08 12.39 210.4 12.52C210.28 12.55 210.58 13.05 210.22 13.09C207.67 13.44 205.03 13.28 202.41 13.08C200 12.9 197.61 12.69 195.31 12.79C194.01 12.85 193.8 13.4 192.66 13.52C192.86 13.26 193 12.99 193.18 12.73C188 11.79 182.8 12 177.55 11.59C177.32 11.57 177.31 11.03 177.06 10.99C176.58 10.92 176.07 11.49 175.62 11.48C175.06 11.47 175 11.03 174.47 11.02C174.23 11.01 174.25 11.43 173.72 11.31C173.67 11.3 173.67 10.87 173.31 10.89C173.06 10.9 172.74 10.93 172.4 10.94C171.34 10.97 170.01 11 169.38 10.99C168.3 10.97 167.54 10.2 167.15 10.1C166.08 9.82 166.01 10.49 165.09 10.35C158.75 9.41 152.77 7.82 146.23 7.13C146.04 7.11 145.86 7.09 145.67 7.07C145.24 7.03 143.61 7.64 142.83 7.55C142.57 7.52 141.21 7.22 141 7.19C140.18 7.07 139.49 6.57 139.03 6.44C138.16 6.19 137.11 6.82 136.62 6.86C135.76 6.92 134.25 6.71 133.9 6.66C133.04 6.55 133.4 5.7 132.76 5.85C132.58 5.9 132.7 6.58 132.07 6.53C131.53 6.48 131.35 5.96 130.99 5.83C130.63 5.71 129.89 6.42 129.66 6.38C128.47 6.16 127.99 5.6 126.69 5.44C125.62 5.32 120.57 5.09 120.14 5.21C120.02 5.24 119.92 5.27 119.84 5.3C119.33 5.49 119.44 5.61 119.79 5.69C120.33 5.81 121.39 5.83 121.5 5.86C122.42 6.13 122.25 6.43 123.26 5.94C123.9 7.88 127.16 5.33 127.69 7.59C128.62 6.21 129.19 7.01 130 7.38C131.09 7.89 130.31 6.96 131.14 7.03C131.46 7.06 132.36 7.8 132.86 7.75C133.36 7.7 133.61 7.21 134.27 7.23C135.45 7.28 136.38 7.58 137.33 8.26C137.53 8.01 137.71 7.75 137.91 7.49C138.58 7.83 139.25 8.17 139.91 8.5C139.81 8.26 139.72 8.01 139.63 7.77C139.83 7.75 140.03 7.73 140.24 7.72C140.87 8.12 141.48 8.49 142.14 8.91C144.09 7.69 143.46 8.83 144.47 9.09C145.09 9.25 145.58 9.04 146.06 8.87C146.35 8.76 146.63 8.68 146.93 8.71C148 8.81 148.5 8.77 149.57 8.95C150.19 9.05 151.16 9.93 150.43 8.63C152.39 8.76 155.1 8.77 156.77 9.5C157.27 9.71 156.53 9.99 156.61 10.05C157.02 10.33 157.47 9.77 157.91 9.92C158.63 10.17 160.02 10.85 160.59 11.05C161.41 11.34 162.85 10.74 163 10.7C163.8 10.49 163.91 11.18 164.16 11.17C165.59 11.11 165.94 10.88 166.17 12.33C166.62 11.79 168.27 11 168.49 12.06C168.63 11.16 169.86 11.49 170.66 11.38C170.77 11.66 170.88 11.94 170.98 12.23C171.37 11.93 171.82 11.77 172.29 11.71C174.05 11.44 176.35 12.34 178.03 12.59C178.09 12.6 178.21 11.92 178.53 12.09C178.55 12.1 178.5 12.41 178.71 12.46C179.42 12.63 182.09 13.52 182.41 13.54C183.56 13.62 183.77 13.11 184.48 13.09C185.4 13.05 185.52 13.52 186.4 13.49C186.81 13.47 187.2 12.87 187.85 12.98C188.22 13.04 188.25 13.52 188.55 13.57C189.62 13.74 190.42 13.46 191.37 14.11C191.65 12.59 192.08 13.72 192.55 13.85C194.47 14.36 196.87 13.76 198.52 13.92C199.85 14.06 201.12 14.22 202.39 14.39C206.03 14.88 209.51 15.47 213.25 15.63C214.07 15.66 214.26 14.9 215.12 14.94C215.51 14.97 215.91 15.52 216.54 15.53C217.04 15.53 217.77 15.25 218.4 15.24C218.57 15.24 218.59 15.76 218.84 15.77C220.72 15.78 222.56 15.39 224.46 15.1C225.16 14.99 225.61 15.67 225.46 14.47C225.73 14.76 226.01 15.01 226.27 15.3C227.22 14.52 228.03 15.28 229.35 15.05C229.49 15.02 230.44 14.15 231.04 14.73C231.06 14.3 230.96 13.94 230.96 13.55C231.5 13.37 232.38 13.82 232.75 13.85C233.13 13.89 233.35 13.32 233.47 13.31C233.9 13.27 233.84 14 233.87 14.01C235.91 14.6 235.69 14.22 236.81 13.04C237.08 12.74 239.23 13.36 239.54 12.45C239.6 12.8 239.51 13.12 239.52 13.46C240.17 13.48 240.79 13.5 241.44 13.5C241.26 13.18 241.06 12.87 240.9 12.55C242.21 12.67 243.13 11.71 244.14 11.5C244.75 11.37 244.84 12.12 245.17 11.85C245.23 11.8 244.97 11.35 245.16 11.25C245.44 11.09 245.73 10.95 245.96 10.84C246.94 10.39 247.74 10.44 248.99 9.98C249.71 9.72 249.95 8.61 251.2 8.7C251.31 8.71 252.64 8.99 252.75 7.65C253.1 7.89 253.35 7.99 253.63 8.2C254.09 6.05 254.49 7.75 256.33 7.28C257.28 7.05 259.98 5.27 260.79 4.57C261.27 4.16 260.91 3.58 260.99 3.5C261.47 3.03 261.81 3.6 262.28 3.18C262.58 2.91 262.79 2.37 263.04 1.94C263.18 1.72 263.33 1.53 263.52 1.43C263.94 1.21 264.09 2.1 264.51 1.48C264.6 1.35 263.87 1 264.63 0.81C264.75 0.78 266.15 0.76 266.45 0.76C266.17 1.47 264.99 2.94 264.52 3.47C264.44 3.56 264.35 3.66 264.26 3.76C260.54 7.71 254.39 11.55 247.62 14.82L247.73 14.77C235.13 18.71 225.56 17.41 218.07 17.55C216.9 17.52 216.13 16.8 215.38 16.74C214.62 16.68 215.26 17.34 214.57 17.28C213.88 17.23 213.38 16.76 212.74 16.72C209.28 16.5 205.81 16.24 202.38 16.06C201.49 16.02 200.62 15.97 199.75 15.94C198.63 15.89 197.73 16.41 196.72 16.39C196.32 16.38 196.32 15.7 196.04 15.7C193.02 15.7 190.2 16.29 187.19 16.12C185.94 16.04 184.61 15.42 183.38 15.31C182.35 15.23 181.27 15.58 180.36 15.54C179.85 15.53 179.62 14.99 179.44 14.94C178.81 14.77 179 15.42 178.68 15.41C177.78 15.36 177.4 14.56 176.56 14.57C176.23 14.58 176.23 15.07 175.76 15.12C175.13 15.17 175.4 14.73 174.96 14.69C174.94 14.68 175 15.04 174.76 15.04C173.9 15.03 172.96 15.08 171.83 15.01C171.13 14.98 170.45 14.93 169.85 14.83C166.96 14.36 164.24 13.26 161.6 12.74C160.93 12.61 161.04 13.09 160.82 13.08C159.78 13.04 159.49 12.44 158.39 12.49C158.2 12.49 157.4 13.02 156.73 12.77C156.37 12.63 156.01 12.18 155.7 12.05C155.4 11.91 155.27 12.48 154.89 12.43C154.2 12.34 154.45 11.97 153.46 11.91C153.05 11.89 151.66 12.27 150.64 12.11C149.22 11.88 147.53 11.31 145.84 11.02C145.56 10.97 145.28 10.93 144.99 10.91C144.32 10.84 143.41 11.37 142.36 11.29C141.08 11.2 138.69 10.9 137.35 10.79C136.66 10.74 136.66 10.11 136.58 10.08C136.07 9.86 136.22 10.58 135.88 10.53C135.39 10.45 134.99 9.9 134.54 9.83C134.27 9.79 134.18 10.3 134.12 10.3C131.86 10.29 129.85 10.07 127.62 9.9C124.86 9.69 122.11 9.47 119.35 9.21C110 8.28 101.15 7.4 92.17 7.1C91.41 7.07 91.23 6.67 90.77 6.54C90.64 6.5 90.49 6.49 90.29 6.51C89.42 6.61 88.58 8.01 87.86 6.45C87.84 6.77 87.84 6.99 87.81 7.28C86.02 6.83 84.21 7.3 82.46 7.37C81.15 7.42 80 7.38 78.8 7.37C77.72 7.35 77.82 6.8 76.9 7.54C72.31 7.18 67.68 7.45 63.13 6.97C62.13 8.2 61.08 7.52 59.6 7.45C59.42 7.45 59.64 7.86 59.11 7.86C58.44 7.87 58.06 7.24 56.92 7.38C56.63 7.41 54.5 8.34 53.66 8.06C52.81 7.79 51.64 7.72 50.77 7.49C50.93 7.75 51.11 7.99 51.28 8.25C50.89 8.35 50.48 8.47 50.11 8.58C50 8.26 49.88 7.93 49.76 7.61C49.58 7.97 49.43 8.32 49.27 8.68C48.47 7.08 49 7.53 48.12 8.2C48.04 8.25 47.98 8.29 47.91 8.32C47.34 8.55 46.82 8.47 46.28 8.72C46.05 8.83 45.97 9.37 45.72 9.47C45.08 9.74 45.36 8.98 44.96 9.05C44.57 9.12 44.11 9.96 43.38 9.72C43.9 8.26 41.92 8.98 41.97 10.05C41.73 10.09 41.52 10.07 41.26 10.14C41.14 7.43 40.14 9.5 39.72 9.94C39.29 10.38 39.2 9.66 39.08 9.71C38.77 9.84 39.05 10.1 38.83 10.14C37.32 10.44 35.83 10.27 34.33 10.54C34.12 10.58 34.39 10.94 34.14 10.95C33.88 10.97 33.55 10.62 33.2 10.73C33.1 10.76 33.15 11.12 33 11.15C31.58 11.47 30.19 11.77 28.8 12.1C27 12.52 25.19 12.94 23.34 13.47C23.05 13.55 22.98 14.24 22.4 14.39C21.81 14.54 20.78 14.25 20.03 14.43C19.84 14.47 19.94 15 19.69 15.06C18.81 15.28 17.94 15.09 17.03 15.3C15.48 15.65 14 16.45 12.38 16.63C12.07 16.67 11.98 16.23 11.53 16.24C10.74 16.26 11.21 16.8 11.09 16.92C10.7 17.34 10.28 16.57 9.89 16.93C9.83 16.98 10.08 17.44 10.02 17.46C9.06 17.86 8.66 16.74 7.8 17.68C6.65 17.32 8.14 16.6 8.19 16.21C8.31 15.24 6.97 14.57 6.26 14.44C5.66 14.33 5.81 14.86 5.61 14.92C4.51 15.27 2.9 15.88 2 15.86C1.46 15.85 2.29 15.37 1.99 15.27C1.69 15.17 1.63 15.61 1.26 15.24C0.87 14.88 0.06 13.71 0 13.07ZM96.62 1.76C95.4 3.12 93.02 3.45 90.8 3.49C89.59 3.5 88.44 3.42 87.55 3.35C85.46 3.17 83.64 1.51 84.08 3.94C86.34 3.94 88.18 3.7 90.57 3.79C90.61 3.79 90.69 3.8 90.79 3.81C91.3 3.87 92.39 4.05 92.81 4.09C93.1 4.12 93.1 4.52 93.5 4.53C93.58 4.53 94.06 4.01 94.24 4.03C94.84 4.09 96.57 4.96 96.81 4.96C97.49 4.92 97.26 4.28 97.57 4.18C98.57 3.86 98.63 4.8 99.63 4.56C99.81 4.51 100.45 3.74 101.17 3.9C101.46 3.96 101.93 4.42 102.16 4.42C103.4 4.41 104.83 3.98 105.95 4.19C106.87 4.37 106.56 4.97 107.03 5.1C107.51 5.24 108.18 4.58 108.52 4.58C109.07 4.57 109.67 5.07 109.83 5.08C113.12 5.36 116.09 5.3 119.27 5.53C117.16 4.97 115.06 4.41 112.97 3.84C111.67 4.33 112.35 3.8 111.58 3.49C110.97 3.25 110.68 4.33 109.86 4.11C109.86 4.11 109.86 4.11 109.86 4.11C109.45 3.99 108.6 3.12 107.65 3.33C107.62 3.34 107.47 3.9 106.79 3.85C105.25 3.72 102.87 3.8 101.15 3.55C100.64 3.48 100.79 2.88 100.19 2.77C99.75 2.69 99.21 3.21 98.53 3.05C97.67 2.84 97.3 1.86 96.64 3.17C96.62 2.69 96.66 2.23 96.62 1.76ZM48.88 4.79C48.76 4.74 46.79 3.66 47.64 5.1C49.91 5.28 52.18 4.67 54.5 4.81C53.57 3.33 52.3 4.09 50.71 4.43C50.71 4.43 50.71 4.43 50.71 4.43C50.63 4.45 50.89 4 50.47 4.13C50.27 4.2 49.57 4.94 48.88 4.79Z"/></g>
+              <ellipse data-underline-light rx="15" ry="9" fill="url(#underline-glow)" opacity="0"/>
+            </svg></span> platform for</span>
+            <span class="title__line" aria-hidden="true">autonomous &amp; expert led pentests</span>
+            <span class="title__line" aria-hidden="true">at machine speed.</span>
+          </h1>
+          <div class="ctas">
+            <a class="btn" href="#" data-cta><span>Book a personalized demo</span><i class="btn__icon" aria-hidden="true"></i></a>
+            <a class="textlink" href="#" data-cta>Start using in 3 minutes</a>
+          </div>
+        </div>
+
+        <!-- ============ Tags and descriptions (travel with the hands) ============ -->
+        <div class="layer layer--text" data-enter="ai">
+          <p class="tag tag--ai" data-move="tag-ai">Your AI Agent</p>
+          <p class="desc desc--ai" data-desc>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever</p>
+        </div>
+        <div class="layer layer--text" data-enter="human">
+          <p class="tag tag--human" data-move="tag-human">Human Assistance</p>
+          <p class="desc desc--human" data-desc>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever</p>
+        </div>
+
+        <!-- ============ Energy: lines → rectangle. Drawn by js/energy.js ============ -->
+        <svg class="energy" data-energy aria-hidden="true"></svg>
+
+        <!-- ============ Product frame ============ -->
+        <div class="frame" data-frame>
+          <div class="strip">
+            <div class="strip__hatch" data-hatch></div>
+            <div class="strip__line" data-strip-line></div>
+            <div class="tabs" role="tablist" aria-label="Pentest workflow" data-tabs>
+              <button class="tab" role="tab" type="button" id="tab-0" aria-controls="dashboard" aria-selected="true"><i class="ico i-discover"></i>DISCOVER</button>
+              <button class="tab" role="tab" type="button" id="tab-1" aria-controls="dashboard" aria-selected="false" tabindex="-1"><i class="ico i-exploit"></i>EXPLOIT</button>
+              <button class="tab" role="tab" type="button" id="tab-2" aria-controls="dashboard" aria-selected="false" tabindex="-1"><i class="ico i-validate"></i>VALIDATE</button>
+              <button class="tab" role="tab" type="button" id="tab-3" aria-controls="dashboard" aria-selected="false" tabindex="-1"><i class="ico i-fix"></i>FIX</button>
+            </div>
+          </div>
+
+          <div class="dashwrap" data-dash id="dashboard" role="tabpanel" aria-labelledby="tab-0">
+            <div class="dash">
+              <aside class="side">
+                <div class="side__brand"><span class="side__logo"></span><i class="ico i-search"></i></div>
+                <ul class="side__list">
+                  <li class="item" data-target="home"><i class="ico i-home"></i>Home<i class="ico chev i-down"></i></li>
+                  <li class="item"><i class="ico i-pentest"></i>Pentest (PTaaS)<i class="ico chev i-down"></i></li>
+                  <li class="item"><i class="ico i-web"></i>Web DAST<i class="ico chev i-down"></i></li>
+                  <li class="item"><i class="ico i-api"></i>API Security<i class="ico chev i-down"></i></li>
+                  <li class="item"><i class="ico i-cloud"></i>Cloud Security<i class="ico chev i-down"></i></li>
+                  <li class="item"><i class="ico i-mobile"></i>Mobile Security<i class="ico chev i-down"></i></li>
+                </ul>
+                <ul class="side__list side__list--mgmt">
+                  <li class="item"><i class="ico i-target"></i>Manage Targets<i class="ico chev i-down"></i></li>
+                  <li class="item"><i class="ico i-shield"></i>Vulnerabilities<i class="ico chev i-down"></i></li>
+                  <li class="item"><i class="ico i-report"></i>Reports<i class="ico chev i-down"></i></li>
+                  <li class="item"><i class="ico i-trust"></i>Trust Center<i class="ico chev i-down"></i></li>
+                  <li class="item"><i class="ico i-apps"></i>Integrations<i class="ico chev i-down"></i></li>
+                </ul>
+              </aside>
+              <div class="main">
+                <div class="main__head">
+                  <h2>Home</h2>
+                  <span class="main__settings"><i class="ico i-userplus"></i></span>
+                  <span class="main__scan">Start a Scan <i class="ico i-play"></i></span>
+                </div>
+                <div class="metrics">
+                  <div class="metric metric--findings" data-target="findings"><p><i class="ico i-find"></i>Open findings</p><b>700</b></div>
+                  <div class="metric metric--running" data-target="running"><p><i class="ico i-running"></i>Still running</p><b>1</b></div>
+                  <div class="metric metric--grade"><p><i class="ico i-grade"></i>Security grade</p><b>D</b></div>
+                </div>
+                <div class="cards">
+                  <div class="card">
+                    <div class="card__head"><h3>Vulnerabilities Aging</h3><span class="seg"><i>1m</i><i>3m</i><i class="is-on">6m</i><i><em class="ico i-calendar"></em></i></span></div>
+                    <svg class="chart" viewBox="0 0 388.5 247" role="img" aria-label="Vulnerabilities aging bar chart">
+                      <g class="grid"><path d="M80 17.5H375M80 62H375M80 107H375M80 152H375M80 197H375"/></g>
+                      <g class="axis" text-anchor="end"><text x="69" y="22">220</text><text x="69" y="66.5">165</text><text x="69" y="111.5">110</text><text x="69" y="156.5">55</text><text x="69" y="201.5">0</text></g>
+                      <g class="axis" text-anchor="middle"><text x="219" y="225.5">Vulnerability Age</text><text transform="translate(30 97.5) rotate(-90)">Open Vulnerabilities</text></g>
+                      <g data-bars>
+                        <g><rect class="hi" x="90" y="55" width="26" height="142" rx="4"/><rect class="lo" x="90" y="126" width="26" height="71" rx="4"/></g>
+                        <g><rect class="hi" x="139.3" y="86" width="26" height="111" rx="4"/><rect class="lo" x="139.3" y="141.5" width="26" height="55.5" rx="4"/></g>
+                        <g><rect class="hi" x="188.5" y="42.5" width="26" height="154.5" rx="4"/><rect class="lo" x="188.5" y="119.5" width="26" height="77.5" rx="4"/></g>
+                        <g><rect class="hi" x="238" y="22.5" width="26" height="174.5" rx="4"/><rect class="lo" x="238" y="109.5" width="26" height="87.5" rx="4"/></g>
+                        <g><rect class="hi" x="287.3" y="73" width="26" height="124" rx="4"/><rect class="lo" x="287.3" y="134.5" width="26" height="62.5" rx="4"/></g>
+                        <g><rect class="hi" x="336.6" y="133" width="26" height="64" rx="4"/><rect class="lo" x="336.6" y="165" width="26" height="32" rx="4"/></g>
+                      </g>
+                    </svg>
+                  </div>
+                  <div class="card card--grade">
+                    <div class="card__head"><h3>Security Grade</h3><span class="seg seg--solo"><i>All <em class="ico i-down-sm"></em></i></span><span class="seg"><i class="is-on">1m</i><i>3m</i><i>6m</i><i><em class="ico i-calendar"></em></i></span></div>
+                    <svg class="chart" viewBox="0 0 388.5 247" role="img" aria-label="Security grade trend">
+                      <defs><linearGradient id="grade-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fa77f" stop-opacity=".36"/><stop offset="1" stop-color="#1fa77f" stop-opacity=".13"/></linearGradient></defs>
+                      <path d="M19 .5H369" stroke="#eceef3"/>
+                      <g class="grid"><path d="M80 31.5H369M80 69.5H369M80 107H369M80 145H369M80 182.5H369M80 220.5H369"/></g>
+                      <g class="axis" text-anchor="end"><text x="40" y="36.5">A+</text><text x="40" y="74.5">A</text><text x="40" y="112">B</text><text x="40" y="150">C</text><text x="40" y="187.5">D</text><text x="40" y="225.5">E</text></g>
+                      <path d="M102 120 L350.7 141.5 V220.5 H102 Z" fill="url(#grade-fill)"/>
+                      <path d="M102 120 L350.7 141.5" stroke="#1fa77f" stroke-width="2"/>
+                      <circle cx="102" cy="120" r="4.4" fill="#fff" stroke="#1fa77f" stroke-width="1.7"/><circle cx="350.7" cy="141.5" r="4.4" fill="#fff" stroke="#1fa77f" stroke-width="1.7"/>
+                    </svg>
+                  </div>
+                  <div class="card card--cut card--targets">
+                    <div class="card__head"><h3>Most Vulnerable Targets</h3></div>
+                    <div class="card__row"><span class="seg seg--solo"><i>By Target <em class="ico i-down-sm"></em></i></span><span class="seg"><i class="is-on">1m</i><i>3m</i><i>6m</i><i><em class="ico i-calendar"></em></i></span></div>
+                    <hr>
+                  </div>
+                  <div class="card card--cut card--actions" data-target="actions">
+                    <div class="card__head"><h3>Recommended Security Actions <span class="count">5</span></h3><span class="pct">100%</span></div>
+                    <div class="progress"><span data-progress></span></div>
+                    <hr>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating information panel. Copy per stage lives in js/config.js -->
+          <div class="panel" data-panel role="status">
+            <p class="panel__eyebrow"><i class="ico i-bug"></i><span data-panel-eyebrow>Discover - Live Scan</span></p>
+            <div class="panel__ticks" aria-hidden="true"><span data-panel-ticks></span></div>
+            <hr>
+            <h3 data-panel-title>Mapping your attack surface</h3>
+            <p class="panel__desc" data-panel-desc>The discovery agent behind this running scan is crawling your domains, APIs and cloud accounts, queuing every new asset for testing.</p>
+            <dl data-panel-stats><div><dt>Domains</dt><dd>42</dd></div><div><dt>API endpoints</dt><dd>186</dd></div><div><dt>Cloud assets</dt><dd>27</dd></div></dl>
+          </div>
+          <img class="cursor" data-cursor src="assets/icons/cursor.svg" width="28" height="33" alt="" aria-hidden="true">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/layout.js" defer></script>
+  <script src="js/energy.js" defer></script>
+  <script src="js/walkthrough.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
