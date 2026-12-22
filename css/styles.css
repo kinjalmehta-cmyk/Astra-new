@@ -117,8 +117,8 @@ hr { width: 100%; height: 1px; margin: 0; border: 0; background: var(--app-line)
 
 /* ---------- Hero copy ---------- */
 .copy { z-index: 3; left: 50%; top: calc(125 * var(--u)); width: calc(906 * var(--u)); margin-left: calc(-453 * var(--u)); display: flex; flex-direction: column; align-items: center; }
-.badge { display: flex; align-items: center; gap: calc(12 * var(--u)); height: calc(40 * var(--u)); padding: 0 calc(16 * var(--u)) 0 calc(8 * var(--u)); border-radius: calc(6 * var(--u)); background: #fff; font: 400 calc(16 * var(--u))/1 var(--font-ui); letter-spacing: -.004em; white-space: nowrap; }
-.badge img { width: calc(24 * var(--u)); height: calc(24 * var(--u)); }
+.badge { display: flex; align-items: center; gap: calc(8 * var(--u)); height: max(22px, calc(32 * var(--u))); padding: 0 calc(16 * var(--u)) 0 calc(8 * var(--u)); border-radius: calc(6 * var(--u)); background: #fff; font: 400 max(11px, calc(14 * var(--u)))/1 var(--font-ui); letter-spacing: -.004em; white-space: nowrap; }
+.badge img { width: max(13px, calc(16 * var(--u))); height: max(13px, calc(16 * var(--u))); }
 .title { margin-top: calc(16 * var(--u)); font: 400 calc(64 * var(--u))/1.2 var(--font-display); letter-spacing: -.02em; text-align: center; white-space: nowrap; }
 .title__line { display: block; }
 /* Figma sets "#1 pentest" in Season Mix Medium. Only Regular is available, so the weight is drawn with a hairline stroke. */
@@ -263,7 +263,7 @@ hr { width: 100%; height: 1px; margin: 0; border: 0; background: var(--app-line)
   .nav { left: 12px; right: 12px; top: 12px; width: auto; height: 60px; margin: 0; padding-right: 12px; border-radius: 14px; }
   .nav__cta { height: 38px; }
   .copy { left: 20px; right: 20px; top: 100px; width: auto; margin: 0; }
-  .badge { height: 34px; padding: 0 12px 0 6px; gap: 8px; border-radius: 6px; font-size: 13px; } .badge img { width: 20px; height: 20px; }
+  .badge { height: 30px; padding: 0 14px 0 8px; gap: 8px; border-radius: 6px; font-size: 13px; } .badge img { width: 15px; height: 15px; }
   .title { margin-top: 14px; font-size: clamp(34px, 10.4vw, 52px); line-height: 1.17; white-space: normal; text-wrap: balance; }
   .title__line { display: inline; }
   .ctas { margin-top: 24px; gap: 18px; flex-wrap: wrap; justify-content: center; }
