@@ -137,7 +137,7 @@
     if (reduced) { root.classList.add('is-ready'); showStatic(); onResize(showStatic); return; }
 
     var intro = buildIntro(), scroll = buildScroll(), scene = $('[data-scene]'), inView = true;
-    var wave = Astra.createHandWave($('.hand--ai'));
+    var ascii = Astra.createHandAscii($('.hand--ai'));
     Astra.timelines = { intro: intro, scroll: scroll };
     root.classList.add('is-ready');
 
@@ -150,12 +150,12 @@
     }
 
     new IntersectionObserver(function (e) { inView = e[0].isIntersecting; }).observe(scene);
-    gsap.ticker.add(function (t, dt) { if (inView) { energy.tick(dt / 1000); if (intro.time() > C.intro.hands.at) wave.tick(dt / 1000); } });
+    gsap.ticker.add(function (t, dt) { if (inView) { energy.tick(dt / 1000); if (intro.time() > C.intro.hands.at) ascii.tick(dt / 1000); } });
     window.addEventListener('scroll', function () { walk.sync(scroll.progress()); }, { passive: true });
 
     onResize(function (modeChanged) {
       if (modeChanged) { location.reload(); return; }                         // desktop ↔ mobile use different timelines
-      ScrollTrigger.refresh(); energy.touch(); wave.resize(); walk.relayout();
+      ScrollTrigger.refresh(); energy.touch(); ascii.resize(); walk.relayout();
     });
   }
   function onResize(fn) {

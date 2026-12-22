@@ -30,13 +30,14 @@ Astra.config = {
     glow: 0.55             // fingertip glow opacity
   },
 
-  /* Slow wave through the blue AI hand. The fingertips stay still so the lines stay attached. */
-  handWave: {
-    amplitude: 7,          // height of the long swell, px at 1920 (0 for both this and ripple = off)
-    ripple: 2.2,           // height of the finer ripple on top of it
-    speed: 1,              // 1 = one swell about every 12 seconds, 0.5 = half as fast
-    sheen: 0.05,           // how much the light shifts with the wave
-    fadeIn: 3              // seconds to grow from still to full movement
+  /* Blinking ASCII symbols on the blue AI hand. */
+  handAscii: {
+    cover: 0.48,           // how much of the hand is lit at once: 0.4 = a few patches, 0.7 = most of it
+    cell: 13,              // grid size, px at 1920
+    flash: 0.07,           // share of lit cells that flash brighter
+    strength: 0.95,        // 0 = off, 1 = full
+    speed: 1,              // 0.5 = calmer, 2 = faster
+    fadeIn: 1.5            // seconds to grow from the still picture to the full effect
   },
 
   /* ---------- 3. Scroll: hero → dashboard ----------

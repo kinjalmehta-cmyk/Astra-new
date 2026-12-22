@@ -33,7 +33,7 @@ In the browser console, `Astra.timelines.intro.restart()` replays the opening an
 | `css/styles.css` | Styles. `--s` scales the artwork, `--u` the interface, `--d` the dashboard |
 | `js/layout.js` | Converts Figma coordinates to the current window; fingertip points live here |
 | `js/energy.js` | Draws current, sparks and rectangle as one continuous set of lines |
-| `js/hand-wave.js` | Slow wave through the blue hand (settings: `handWave` in the config) |
+| `js/hand-ascii.js` | Blinking ASCII symbols on the blue hand (settings: `handAscii` in the config) |
 | `js/walkthrough.js` | Tabs, cursor, lifted card, floating panel |
 | `js/main.js` | The page-load and scroll timelines |
 
