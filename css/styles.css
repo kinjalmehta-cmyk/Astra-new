@@ -145,18 +145,20 @@ hr { width: 100%; height: 1px; margin: 0; border: 0; background: var(--app-line)
 .energy { z-index: 4; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
 
 /* ---------- Product frame ---------- */
-.frame { z-index: 5; left: var(--rect-x); top: var(--rect-y); width: var(--rect-w); padding-bottom: calc(32 * var(--u)); }
-.strip { position: relative; height: calc(80 * var(--u)); }
-.strip__hatch { position: absolute; inset: 0; opacity: .4; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14.7209' height='16.35' viewBox='0 0 14.7209 16.35'%3E%3Cpath d='M-7.36 8.175L7.36-8.175M0 16.35L14.7209 0M7.36 24.525L22.08 8.175' stroke='%23fff' stroke-width='.75'/%3E%3C/svg%3E") 0 0 / 7.36px 8.175px; }
-.strip__line { position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: #fff; transform-origin: 0 50%; }
-.tabs { position: absolute; inset: calc(16 * var(--u)); display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(12 * var(--u)); }
-.tab { position: relative; display: flex; align-items: center; justify-content: center; gap: calc(10 * var(--u)); border-radius: calc(4 * var(--u)); background: #fff; color: #969696; font: 500 calc(16 * var(--u))/1 var(--font-ui); letter-spacing: -.018em; transition: background-color .45s ease, color .45s ease; }
-.tab .ico { width: calc(16 * var(--u)); height: calc(16 * var(--u)); }
-.tab:hover { color: #55606f; }
-.tab[aria-selected="true"] { background: var(--blue); color: #fff; }
+.frame { left: var(--rect-x); top: var(--rect-y); width: var(--rect-w); padding-bottom: calc(32 * var(--u)); }
+/* order: tabs (3) < energy and rectangle lines (4) < dashboard (5) < panel, cursor (6) */
+.strip { position: relative; z-index: 3; height: calc(56 * var(--u)); }
+.strip__hatch { position: absolute; inset: 0; opacity: .5; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14.72' height='24.2' viewBox='0 0 14.72 24.2'%3E%3Cpath d='M0.37 -23.87L-29.07 8.83M0.37 0.33L-29.07 33.03M15.09 -23.87L-14.35 8.83M15.09 0.33L-14.35 33.03M29.81 -23.87L0.37 8.83M29.81 0.33L0.37 33.03' stroke='%23fff'/%3E%3C/svg%3E") 0 0 / calc(14.72 * var(--u)) calc(24.2 * var(--u)); }
+.strip__line { position: absolute; z-index: 1; left: 0; right: 0; bottom: -1px; height: 1px; background: #fff; transform-origin: 0 50%; }
+.tabs { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(12 * var(--u)); }
+.tab { position: relative; display: flex; align-items: center; justify-content: center; gap: calc(10 * var(--u)); background: rgba(0, 0, 0, .08); -webkit-backdrop-filter: blur(calc(22 * var(--u))); backdrop-filter: blur(calc(22 * var(--u))); color: #fff; font: 600 calc(16 * var(--u))/1 var(--font-ui); letter-spacing: -.018em; transition: background-color .45s ease; }
+.tab .ico { width: calc(18 * var(--u)); height: calc(18 * var(--u)); }
+.tab:hover { background: rgba(0, 0, 0, .14); }
+.tab[aria-selected="true"] { gap: calc(8 * var(--u)); background: var(--blue); }
+.tab[aria-selected="true"] .ico { width: calc(20 * var(--u)); height: calc(20 * var(--u)); }
 
 /* ---------- Dashboard ---------- */
-.dashwrap { isolation: isolate; margin: calc(32 * var(--d)) calc(32 * var(--u)) 0; }
+.dashwrap { position: relative; z-index: 5; margin: calc(32 * var(--d)) calc(32 * var(--u)) 0; }
 .dash { position: relative; display: grid; grid-template-columns: calc(224 * var(--d)) 1fr; height: calc(623 * var(--d)); border-radius: calc(8 * var(--d)); overflow: hidden; background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, .12); font: 400 calc(14.6 * var(--d))/1.2 var(--font-app); color: var(--app-text); }
 .side { position: relative; padding: 0 0 0 calc(11 * var(--d)); background: #f6f8fa; }
 .side__brand { position: relative; height: calc(55 * var(--d)); margin-right: calc(24 * var(--d)); border-bottom: 1px solid #dde1ea; display: flex; align-items: center; justify-content: space-between; color: #4a5060; }
@@ -221,7 +223,7 @@ hr { width: 100%; height: 1px; margin: 0; border: 0; background: var(--app-line)
 .metric.is-lifted p { color: #b0b0ab; }
 
 /* ---------- Floating panel ---------- */
-.panel { position: absolute; left: 0; top: 0; width: calc(340 * var(--d)); padding: calc(20 * var(--d)); border-radius: calc(12 * var(--d)); background: #fff; box-shadow: 0 0 0 .5px rgba(0, 0, 0, .16), -2px 4px 32px rgba(0, 0, 0, .03), -7px 8px 60px rgba(0, 0, 0, .10); color: var(--ink); pointer-events: none; }
+.panel { position: absolute; z-index: 6; left: 0; top: 0; width: calc(340 * var(--d)); padding: calc(20 * var(--d)); border-radius: calc(12 * var(--d)); background: #fff; box-shadow: 0 0 0 .5px rgba(0, 0, 0, .16), -2px 4px 32px rgba(0, 0, 0, .03), -7px 8px 60px rgba(0, 0, 0, .10); color: var(--ink); pointer-events: none; }
 .panel__eyebrow { display: flex; align-items: center; gap: calc(3 * var(--d)); opacity: .7; font: 400 calc(10 * var(--d))/1.32 "Switzer", sans-serif; text-transform: uppercase; }
 .panel__eyebrow .ico { width: calc(13 * var(--d)); height: calc(13 * var(--d)); }
 .panel__ticks { height: calc(12 * var(--d)); margin: calc(8 * var(--d)) 0 calc(16 * var(--d)); background: linear-gradient(90deg, #e5e5e5 60%, transparent 60%) 0 0 / calc(5 * var(--d)) 100%; }
@@ -232,7 +234,7 @@ hr { width: 100%; height: 1px; margin: 0; border: 0; background: var(--app-line)
 .panel dl div { padding: calc(14 * var(--d)) calc(4 * var(--d)); background: #f3f6fb; }
 .panel dt { opacity: .7; font: 400 calc(10 * var(--d))/1.32 "Switzer", sans-serif; white-space: nowrap; }
 .panel dd { margin-top: calc(4 * var(--d)); font: 400 calc(20 * var(--d))/1.19 var(--font-display); letter-spacing: -.03em; }
-.cursor { position: absolute; left: 0; top: 0; width: calc(27.5 * var(--u)); height: calc(32.5 * var(--u)); filter: drop-shadow(-2px 5px 6px rgba(0, 0, 0, .11)); pointer-events: none; }
+.cursor { position: absolute; z-index: 6; left: 0; top: 0; width: calc(27.5 * var(--u)); height: calc(32.5 * var(--u)); filter: drop-shadow(-2px 5px 6px rgba(0, 0, 0, .11)); pointer-events: none; }
 
 /* ---------- Before JS has laid out the first frame ---------- */
 .js:not(.is-ready) .scene > * { visibility: hidden; }
@@ -274,8 +276,8 @@ hr { width: 100%; height: 1px; margin: 0; border: 0; background: var(--app-line)
   .tag--ai { left: 20px; top: var(--tags-y); } .tag--human { right: 20px; top: var(--tags-y); }
   .desc { width: calc(50% - 30px); font-size: 13px; line-height: 1.42; }
   .desc--ai { left: 20px; top: calc(var(--tags-y) + 40px); } .desc--human { right: 20px; top: calc(var(--tags-y) + 40px); }
-  .strip { height: 54px; } .tabs { inset: 8px; gap: 5px; }
-  .tab { font-size: clamp(10.5px, 3vw, 14px); border-radius: 4px; } .tab .ico { display: none; }
+  .strip { height: 46px; } .tabs { gap: 5px; }
+  .tab { font-size: clamp(10.5px, 3vw, 14px); } .tab .ico { display: none; }
   .frame { padding-bottom: 12px; }
   .dashwrap { margin: 12px 12px 0; }
   .dash { display: block; height: auto; }

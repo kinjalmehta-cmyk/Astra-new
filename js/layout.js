@@ -58,12 +58,13 @@
       L.tagAi = { x: 0, y: 0 }; L.tagHuman = { x: 0, y: 0 };      // tags fade out on mobile, there is no room beside the frame
     } else {
       L.tagAi = { x: -79 * s, y: R.y - 14.5 * u - tagAi.offsetTop };
+      if (tagAi.offsetLeft - 79 * s + tagAi.offsetWidth > R.x - 6) L.tagAi.y = R.y - tagAi.offsetHeight - 14 * u - tagAi.offsetTop;   // no room beside the frame: sit above it
       L.tagHuman = { x: 24 * s, y: R.y - 106.5 * u - tagHuman.offsetTop };
     }
 
     var cfg = Astra.config.scroll;
     L.scroll = Math.round(vh * cfg.length);
-    L.sceneH = Math.max(vh, Math.round(R.y + R.h + (mobile ? 90 : 248 * u)));
+    L.sceneH = Math.max(vh, Math.round(R.y + R.h + (mobile ? 90 : 272 * u)));
     set('--hero-h', Math.max(vh, 1040 * s));
     set('--scene-h', L.sceneH);
     set('--story-h', Math.max(L.sceneH + Math.round(L.scroll * cfg.pinned), L.scroll + vh + 2));

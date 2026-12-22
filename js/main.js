@@ -104,7 +104,7 @@
     tl.fromTo('[data-strip-line]', { scaleX: 0 }, { scaleX: 1, duration: span, immediateRender: false }, r[0]);
     tl.fromTo('[data-hatch]', { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)', duration: span, immediateRender: false }, r[0]);
     tabs.forEach(function (t, i) {
-      tl.fromTo(t, { clipPath: 'inset(0 100% 0 0 round 4px)', x: -10 }, { clipPath: 'inset(0 0% 0 0 round 4px)', x: 0, duration: span * 0.42, ease: S.tabs.ease, immediateRender: false }, r[0] + i * span * 0.58 / 3);
+      tl.fromTo(t, { clipPath: 'inset(0 100% 0 0)', x: -10 }, { clipPath: 'inset(0 0% 0 0)', x: 0, duration: span * 0.42, ease: S.tabs.ease, immediateRender: false }, r[0] + i * span * 0.58 / 3);
     });
     step('[data-dash]', { autoAlpha: 0, y: S.dashboard.y }, { autoAlpha: 1, y: 0 }, 'dashboard');
     tl.set({}, {}, 100);

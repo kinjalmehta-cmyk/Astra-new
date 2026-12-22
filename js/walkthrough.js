@@ -40,7 +40,7 @@
       if (L.mobile) {
         x = (L.rect.w - w) / 2;
         y = t.y + t.h + 16;
-      } else if (st.place === 'figma') { x = 881 * L.u; y = 225 * L.u; }
+      } else if (st.place === 'figma') { x = 881 * L.u; y = 201 * L.u; }
       else if (st.place === 'right') { x = t.x + t.w + 75 * d; y = t.y + 46 * d; }
       else { x = t.x - w * 0.62; y = t.y - h - 20 * d; }
       if (!L.mobile) x = Math.min(x, L.vw - L.rect.x - w - 10);        // stay inside the window on tablets
@@ -146,7 +146,7 @@
       play: play,
       /* called on scroll: starts once enough of the dashboard is on screen, resets when it scrolls away */
       sync: function (scrollProgress) {
-        var L = Astra.L, r = frame.getBoundingClientRect(), need = L.mobile ? 300 * L.d : (225 + 150) * L.u;
+        var L = Astra.L, r = frame.getBoundingClientRect(), need = L.mobile ? 300 * L.d : (201 + 150) * L.u;
         var want = scrollProgress >= cfg.startAt && r.top + need < window.innerHeight && r.bottom > 80;
         if (want && !active) {
           active = true;
