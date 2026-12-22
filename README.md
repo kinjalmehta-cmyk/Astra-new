@@ -51,6 +51,6 @@ In the browser console, `Astra.timelines.intro.restart()` replays the opening an
   Add licensed files to `assets/fonts` and update the `@font-face` rules at the top of `css/styles.css`.
   The navigation letter-spacing is adjusted so Switzer takes the same width as Regesto Grotesk. When the real font is
   in, set `--nav-tracking: .04em` and `--nav-cta-tracking: .03em`, and put `"Regesto Grotesk"` first in the `.nav__link` and `.nav__cta` fonts.
-- **Copy:** the two descriptions under the hands are still the Lorem Ipsum from Figma. The Exploit, Validate and Fix
-  panel texts in `js/config.js` need approval; Figma only contains the Discover panel.
+- **Copy:** the two descriptions under the hands (`index.html`) and the Exploit, Validate and Fix panel texts
+  (`js/config.js`) were written for this build and need approval. Figma has Lorem Ipsum and only the Discover panel.
 - **Links:** navigation and buttons point to placeholders.

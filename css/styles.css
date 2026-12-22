@@ -139,6 +139,7 @@ hr { width: 100%; height: 1px; margin: 0; border: 0; background: var(--app-line)
 .tag--ai { left: calc(152 * var(--s)); top: calc(var(--oy) + calc(741 * var(--s))); }
 .tag--human { right: calc(83 * var(--s)); top: calc(var(--oy) + calc(685 * var(--s))); }
 .desc { position: absolute; font: 400 calc(20 * var(--u))/1.5 var(--font-ui); letter-spacing: -.021em; color: #3d3d3d; }
+.desc span { display: block; white-space: nowrap; }                      /* one span per line, four lines as in Figma */
 .desc--ai { left: calc(152 * var(--s)); top: calc(var(--oy) + calc(741 * var(--s)) + calc(59 * var(--u))); width: calc(333 * var(--u)); }
 .desc--human { right: calc(94 * var(--s)); top: calc(var(--oy) + calc(685 * var(--s)) + calc(54 * var(--u))); width: calc(320 * var(--u)); text-align: right; }
 
@@ -277,6 +278,7 @@ hr { width: 100%; height: 1px; margin: 0; border: 0; background: var(--app-line)
   .tag { height: 28px; padding: 0 10px; gap: 7px; font-size: 11.5px; } .tag::before { width: 5px; height: 5px; }
   .tag--ai { left: 20px; top: var(--tags-y); } .tag--human { right: 20px; top: var(--tags-y); }
   .desc { width: calc(50% - 30px); font-size: 13px; line-height: 1.42; }
+  .desc span { display: inline; white-space: normal; }
   .desc--ai { left: 20px; top: calc(var(--tags-y) + 40px); } .desc--human { right: 20px; top: calc(var(--tags-y) + 40px); }
   .strip { height: 46px; } .tabs { gap: 5px; }
   .tab { font-size: clamp(10.5px, 3vw, 14px); } .tab .ico { display: none; }
