@@ -48,6 +48,8 @@ In the browser console, `Astra.timelines.intro.restart()` replays the opening an
 - **Fonts:** the design uses Regesto Grotesk, Matter and Season Mix Medium. Their files were not available, so
   Switzer stands in for the first two and Season Mix Regular (a **trial** file) for the headline.
   Add licensed files to `assets/fonts` and update the `@font-face` rules at the top of `css/styles.css`.
+  The navigation letter-spacing is adjusted so Switzer takes the same width as Regesto Grotesk. When the real font is
+  in, set `--nav-tracking: 0` and `--nav-cta-tracking: .03em`, and put `"Regesto Grotesk"` first in the `.nav__link` and `.nav__cta` fonts.
 - **Copy:** the two descriptions under the hands are still the Lorem Ipsum from Figma. The Exploit, Validate and Fix
   panel texts in `js/config.js` need approval; Figma only contains the Discover panel.
 - **Links:** navigation and buttons point to placeholders.
