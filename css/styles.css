@@ -80,8 +80,8 @@ hr { width: 100%; height: 1px; margin: 0; border: 0; background: var(--app-line)
 
 .leaves { inset: 0; pointer-events: none; }
 .leaf { position: absolute; height: auto; }
-.leaf--right { right: calc(-108 * var(--s)); top: calc(-34 * var(--s)); width: calc(681 * var(--s)); transform-origin: 78% 0; }
-.leaf--left { left: calc(-100 * var(--s)); top: calc(-52 * var(--s)); width: calc(436 * var(--s)); transform-origin: 0 22%; }
+.leaf--right { right: calc(-108 * var(--s)); top: calc(-35 * var(--s)); width: calc(551 * var(--s)); transform-origin: 78% 0; }
+.leaf--left { left: calc(-100 * var(--s)); top: calc(-52 * var(--s)); width: calc(345 * var(--s)); transform-origin: 0 22%; }
 
 .hands, .layer { inset: 0; position: absolute; pointer-events: none; }
 .hand { position: absolute; height: auto; max-width: none; }
@@ -270,8 +270,8 @@ hr { width: 100%; height: 1px; margin: 0; border: 0; background: var(--app-line)
   .btn { height: 50px; padding: 3px 3px 3px 14px; gap: 10px; border-radius: 8px; font-size: 16px; }
   .btn__icon { width: 42px; border-radius: 5px; } .btn__icon::before { width: 12px; height: 22px; }
   .textlink { font-size: 16px; text-underline-offset: 3px; }
-  .leaf--right { width: 200px; right: -40px; top: -12px; }
-  .leaf--left { width: 112px; left: -54px; top: 6px; }
+  .leaf--right { width: 162px; right: -32px; top: -10px; }
+  .leaf--left { width: 90px; left: -43px; top: 6px; }
   .rail { width: 6px; } .rail::before { width: 6px !important; } .rail__labels { display: none; }
   .arcs { display: none; } .noise { height: 100%; opacity: .7; -webkit-mask: linear-gradient(#000 60%, transparent); mask: linear-gradient(#000 60%, transparent); }
   .tag { height: 28px; padding: 0 10px; gap: 7px; font-size: 11.5px; } .tag::before { width: 5px; height: 5px; }
